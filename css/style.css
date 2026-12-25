@@ -57,3 +57,12 @@ dialog{max-width:none;width:min(850px,94vw);max-height:90vh;padding:0;border:1px
 .video-frame .video-iframe-loading{position:absolute;left:0;top:0;opacity:0;pointer-events:none}
 .video-status{margin:0;padding:10px 15px;background:#171717;color:#fff4e6;font-size:13px}
 .video-frame [hidden]{display:none!important}
+
+/* Hero: editing in the main frame; photography as the inset. */
+.studio-video>img{object-position:center 47%}
+.studio-video .shot-shade{background:linear-gradient(180deg,#101010c9,transparent 40%,transparent 58%,#101010b0)}
+.studio-video .hero-video-play{top:46%;left:50%;width:clamp(40px,5vw,64px);z-index:1}
+.studio-photo .edit-screen{aspect-ratio:16/10}
+.studio-photo .edit-screen img{object-position:center 34%}
+.photo-credit{display:block;padding:6px 8px;color:#fff4e6;font-size:clamp(8px,.9vw,11px);font-weight:700;line-height:1.2}
+@media(max-width:700px){.studio-video .shot-credit strong{font-size:clamp(20px,6vw,34px)}.studio-photo .photo-credit{padding:5px}}

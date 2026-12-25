@@ -46,6 +46,22 @@
     "coverSource": "https://framerusercontent.com/images/zQWWz7hQyqKjoUB2QyPmpGz1T4.jpg?scale-down-to=1024&width=1444&height=2238"
   },
   {
+    "id": "kuntal-orange-pin",
+    "title": "Orange",
+    "categories": [
+      "content"
+    ],
+    "type": "external-portfolio",
+    "image": "assets/images/kuntal-orange-pin.webp",
+    "url": "https://www.pinterest.com/pin/237283474113278117/",
+    "label": "Content creation · Pinterest",
+    "credit": "Kuntal Jadhav · The K Edit",
+    "description": "A warm vintage direct-flash portrait with 90s Bollywood-inspired lighting and analog film texture, published by Kuntal on Pinterest. Pinterest labels the image AI-modified. Explore the original pin for the full creative concept.",
+    "featured": true,
+    "portrait": true,
+    "coverSource": "https://i.pinimg.com/736x/86/c6/7b/86c67bc946a438d0fa86cd03522571f1.jpg"
+  },
+  {
     "id": "kuntal-royal-pin",
     "title": "Royal Look — Orange Aesthetics",
     "categories": [
@@ -57,7 +73,7 @@
     "label": "Content creation · Pinterest",
     "credit": "Kuntal Jadhav · The K Edit",
     "description": "A warm, cinematic royal-look portrait published by Kuntal on Pinterest. Pinterest labels the image AI-modified; this locally stored cover is cropped from the original pin preview. Open the original pin to explore it.",
-    "featured": true,
+    "featured": false,
     "portrait": true
   },
   {
