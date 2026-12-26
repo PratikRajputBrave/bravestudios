@@ -11,7 +11,10 @@
     "credit": "Pratik Rajput",
     "description": "Traditional editorial artwork pairing warm gold typography with intricate styling.",
     "featured": true,
-    "portrait": true
+    "portrait": true,
+    "creatorIds": [
+      "pratik"
+    ]
   },
   {
     "id": "yt-qb1Bj9OoGwk",
@@ -27,7 +30,10 @@
     "credit": "Edited by Pratik Rajput",
     "description": "Selected creator video. Play the embedded video here when available, or watch the original on YouTube.",
     "featured": true,
-    "coverSource": "https://i.ytimg.com/vi/qb1Bj9OoGwk/hqdefault.jpg"
+    "coverSource": "https://i.ytimg.com/vi/qb1Bj9OoGwk/hqdefault.jpg",
+    "creatorIds": [
+      "pratik"
+    ]
   },
   {
     "id": "rap91",
@@ -43,7 +49,10 @@
     "description": "Live event photography by Dhairya Rane, originally showcased on Frame Zero. Preview cover captured from the Frame Zero gallery; open the original project for the complete photographs.",
     "featured": true,
     "portrait": true,
-    "coverSource": "https://framerusercontent.com/images/zQWWz7hQyqKjoUB2QyPmpGz1T4.jpg?scale-down-to=1024&width=1444&height=2238"
+    "coverSource": "https://framerusercontent.com/images/zQWWz7hQyqKjoUB2QyPmpGz1T4.jpg?scale-down-to=1024&width=1444&height=2238",
+    "creatorIds": [
+      "dhairya"
+    ]
   },
   {
     "id": "kuntal-orange-pin",
@@ -59,7 +68,10 @@
     "description": "A warm vintage direct-flash portrait with 90s Bollywood-inspired lighting and analog film texture, published by Kuntal on Pinterest. Pinterest labels the image AI-modified. Explore the original pin for the full creative concept.",
     "featured": true,
     "portrait": true,
-    "coverSource": "https://i.pinimg.com/736x/86/c6/7b/86c67bc946a438d0fa86cd03522571f1.jpg"
+    "coverSource": "https://i.pinimg.com/736x/86/c6/7b/86c67bc946a438d0fa86cd03522571f1.jpg",
+    "creatorIds": [
+      "kuntal"
+    ]
   },
   {
     "id": "kuntal-royal-pin",
@@ -74,7 +86,10 @@
     "credit": "Kuntal Jadhav · The K Edit",
     "description": "A warm, cinematic royal-look portrait published by Kuntal on Pinterest. Pinterest labels the image AI-modified; this locally stored cover is cropped from the original pin preview. Open the original pin to explore it.",
     "featured": false,
-    "portrait": true
+    "portrait": true,
+    "creatorIds": [
+      "kuntal"
+    ]
   },
   {
     "id": "creator-campaign",
@@ -93,6 +108,9 @@
       "assets/images/pratik.webp",
       "assets/images/kuntal.webp",
       "assets/images/dhairya.webp"
+    ],
+    "creatorIds": [
+      "pratik"
     ]
   },
   {
@@ -110,7 +128,11 @@
     "credit": "Kuntal Jadhav · Creator / Pratik Rajput · Editor",
     "description": "Selected creator video. Play the embedded video here when available, or watch the original on YouTube.",
     "featured": true,
-    "coverSource": "https://i.ytimg.com/vi/Ravw08rii70/hqdefault.jpg"
+    "coverSource": "https://i.ytimg.com/vi/Ravw08rii70/hqdefault.jpg",
+    "creatorIds": [
+      "pratik",
+      "kuntal"
+    ]
   },
   {
     "id": "playbook",
@@ -126,7 +148,10 @@
     "description": "A sports photography project featuring motion and atmosphere. Preview cover captured from the Frame Zero gallery; open the original project for the complete photographs.",
     "featured": false,
     "portrait": true,
-    "coverSource": "https://framerusercontent.com/images/n264pq0nn93W3fYaWOydxDixm8.jpg?width=1024&height=573"
+    "coverSource": "https://framerusercontent.com/images/n264pq0nn93W3fYaWOydxDixm8.jpg?width=1024&height=573",
+    "creatorIds": [
+      "dhairya"
+    ]
   },
   {
     "id": "yt-QNGVE7vNcPQ",
@@ -142,7 +167,10 @@
     "credit": "Edited by Pratik Rajput",
     "description": "Selected creator video. Play the embedded video here when available, or watch the original on YouTube.",
     "featured": false,
-    "coverSource": "https://i.ytimg.com/vi/QNGVE7vNcPQ/hqdefault.jpg"
+    "coverSource": "https://i.ytimg.com/vi/QNGVE7vNcPQ/hqdefault.jpg",
+    "creatorIds": [
+      "pratik"
+    ]
   },
   {
     "id": "yt-3QY3hEksNpI",
@@ -158,7 +186,10 @@
     "credit": "Edited by Pratik Rajput",
     "description": "Selected creator video. Play the embedded video here when available, or watch the original on YouTube.",
     "featured": false,
-    "coverSource": "https://i.ytimg.com/vi/3QY3hEksNpI/hqdefault.jpg"
+    "coverSource": "https://i.ytimg.com/vi/3QY3hEksNpI/hqdefault.jpg",
+    "creatorIds": [
+      "pratik"
+    ]
   },
   {
     "id": "yt-p0j5IAqtwi4",
@@ -174,7 +205,10 @@
     "credit": "Edited by Pratik Rajput",
     "description": "Selected creator video. Play the embedded video here when available, or watch the original on YouTube.",
     "featured": false,
-    "coverSource": "https://i.ytimg.com/vi/p0j5IAqtwi4/hqdefault.jpg"
+    "coverSource": "https://i.ytimg.com/vi/p0j5IAqtwi4/hqdefault.jpg",
+    "creatorIds": [
+      "pratik"
+    ]
   },
   {
     "id": "ig-edit",
@@ -187,7 +221,10 @@
     "label": "Instagram video",
     "credit": "Edited by Pratik Rajput",
     "description": "Open the original video on Instagram.",
-    "featured": false
+    "featured": false,
+    "creatorIds": [
+      "pratik"
+    ]
   },
   {
     "id": "aarohi",
@@ -201,7 +238,10 @@
     "credit": "Pratik Rajput",
     "description": "A portrait-led design with expressive green typography and floral details.",
     "featured": true,
-    "portrait": true
+    "portrait": true,
+    "creatorIds": [
+      "pratik"
+    ]
   },
   {
     "id": "pratik-card",
@@ -215,7 +255,10 @@
     "credit": "Pratik Rajput",
     "description": "A personal branding artwork inspired by studio and visual production.",
     "featured": false,
-    "portrait": true
+    "portrait": true,
+    "creatorIds": [
+      "pratik"
+    ]
   },
   {
     "id": "kuntal-social",
@@ -229,7 +272,10 @@
     "credit": "Pratik Rajput",
     "description": "A monochrome editorial social-media composition.",
     "featured": false,
-    "portrait": true
+    "portrait": true,
+    "creatorIds": [
+      "pratik"
+    ]
   },
   {
     "id": "kuntal-stamp",
@@ -243,7 +289,10 @@
     "credit": "Pratik Rajput",
     "description": "A postage-stamp-inspired illustration and sunflower motif.",
     "featured": false,
-    "portrait": true
+    "portrait": true,
+    "creatorIds": [
+      "pratik"
+    ]
   },
   {
     "id": "anime",
@@ -259,7 +308,10 @@
     "description": "Expressive portrait and event photography from Dhairya’s Frame Zero portfolio. Preview cover captured from the Frame Zero gallery; open the original project for the complete photographs.",
     "featured": false,
     "portrait": true,
-    "coverSource": "https://framerusercontent.com/images/GaPLQSMxD74t64tufMGbkJACSK8.jpg?scale-down-to=1024&width=4000&height=6000"
+    "coverSource": "https://framerusercontent.com/images/GaPLQSMxD74t64tufMGbkJACSK8.jpg?scale-down-to=1024&width=4000&height=6000",
+    "creatorIds": [
+      "dhairya"
+    ]
   },
   {
     "id": "live-uncut",
@@ -275,7 +327,10 @@
     "description": "Concert photography shaped by dramatic stage lighting and atmosphere. Preview cover captured from the Frame Zero gallery; open the original project for the complete photographs.",
     "featured": false,
     "portrait": true,
-    "coverSource": "https://framerusercontent.com/images/D789yJm93Mg7KlNKgV7VSRPrQyo.jpg?scale-down-to=1024&width=2145&height=3334"
+    "coverSource": "https://framerusercontent.com/images/D789yJm93Mg7KlNKgV7VSRPrQyo.jpg?scale-down-to=1024&width=2145&height=3334",
+    "creatorIds": [
+      "dhairya"
+    ]
   },
   {
     "id": "yt-1rewElTrDtw",
@@ -291,7 +346,10 @@
     "credit": "Content by Kuntal Jadhav",
     "description": "Selected creator video. Play the embedded video here when available, or watch the original on YouTube.",
     "featured": false,
-    "coverSource": "https://i.ytimg.com/vi/1rewElTrDtw/hqdefault.jpg"
+    "coverSource": "https://i.ytimg.com/vi/1rewElTrDtw/hqdefault.jpg",
+    "creatorIds": [
+      "kuntal"
+    ]
   },
   {
     "id": "kuntal-pinterest",
@@ -306,6 +364,9 @@
     "credit": "Kuntal Jadhav",
     "description": "Explore Kuntal’s content creation portfolio directly on Pinterest. The cover is her BRAVE Studios creator announcement, not an individual Pinterest project.",
     "featured": false,
-    "portrait": true
+    "portrait": true,
+    "creatorIds": [
+      "kuntal"
+    ]
   }
 ]

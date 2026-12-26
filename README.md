@@ -16,3 +16,6 @@ Portfolio media: six YouTube thumbnail previews and four Frame Zero gallery prev
 Hero: a single cinematic studio composition combines a concert photograph, video-editing preview and Kuntal’s Pinterest creative portrait using real local portfolio images, with individually clickable projects and no automatic rotation.
 
 Kuntal’s Royal Look — Orange Aesthetics cover uses a crop of her published Pinterest pin preview, linked to the original. Pinterest labels the original image AI-modified.
+
+## Team and creator portfolios
+Assign a unique stable `id` to each member in data/team.json. Set `leadership` to the public designation only for core leadership; all members automatically appear under Meet the BRAVE Ones. Each project lists one or more `creatorIds` matching these IDs, separate from its public credit. Category and creator filters combine; member profile and portfolio buttons select that creator. Regenerate fallback data after editing either JSON.

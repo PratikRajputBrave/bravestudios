@@ -66,3 +66,29 @@ dialog{max-width:none;width:min(850px,94vw);max-height:90vh;padding:0;border:1px
 .studio-photo .edit-screen img{object-position:center 34%}
 .photo-credit{display:block;padding:6px 8px;color:#fff4e6;font-size:clamp(8px,.9vw,11px);font-weight:700;line-height:1.2}
 @media(max-width:700px){.studio-video .shot-credit strong{font-size:clamp(20px,6vw,34px)}.studio-photo .photo-credit{padding:5px}}
+
+/* Leadership and creator credit filters — existing BRAVE design system */
+.creator-filter-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:-9px 0 25px}
+.creator-filter-row>.eyebrow{color:var(--muted)}
+.creator-filter-row .filter-row{margin:0;gap:7px}
+.creator-filter-row .filter{font-size:12px;padding:7px 12px}
+.portfolio-empty{grid-column:1/-1;padding:28px 0;color:var(--muted)}
+.leadership{background:var(--bg);border-top:1px solid var(--line);padding-bottom:65px}
+.leadership-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.leader-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);padding:9px;background:var(--surface);gap:15px;min-width:0}
+.leader-image{border:0;background:#101010;position:relative;overflow:hidden;min-width:0;padding:0;aspect-ratio:4/5}
+.leader-image img{height:100%;object-fit:contain;transition:transform .5s}
+.leader-image:hover img{transform:scale(1.025)}
+.leader-image .arrow{position:absolute;right:12px;bottom:12px;color:var(--cream)}
+.leader-details{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:10px;padding:12px 6px 12px 0;min-width:0}
+.leader-role{color:var(--fg);background:var(--soft);font-size:10px;line-height:1.3;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:6px 9px}
+.leader-details h3{font-size:clamp(24px,3vw,44px);line-height:.95;letter-spacing:-.055em;overflow-wrap:break-word}
+.leader-details p{font-size:13px;color:var(--muted)}
+.leader-details .text-link,.person-portfolio{background:none;border:0;border-bottom:1px solid var(--line);padding:3px 0;color:var(--fg);white-space:normal;text-align:left}
+.leader-details .text-link{margin-top:10px}
+.leader-profile{background:none;border:0;padding:0;font-size:12px;color:var(--muted);text-decoration:underline}
+.person-portfolio{margin-top:12px;font-size:12px;font-weight:700}
+.modal-portfolio{background:var(--orange);color:#101010;border:1px solid var(--orange);padding:8px 13px;font-size:13px;font-weight:700;display:flex;align-items:center;gap:8px}
+@media(max-width:850px){.leader-card{grid-template-columns:1fr}.leader-image{aspect-ratio:4/5}.leader-details{padding:7px 5px 12px}}
+@media(max-width:700px){.leadership{padding-bottom:40px}.leadership-grid{gap:10px}.leader-card{padding:6px;gap:4px}.leader-details h3{font-size:23px}.leader-details p{font-size:11px}.leader-role{font-size:9px;padding:4px 6px}.leader-details .text-link{font-size:11px}.creator-filter-row{gap:6px;margin:-4px 0 20px}.creator-filter-row .filter{font-size:11px;padding:6px 9px}}
+@media(max-width:360px){.leader-details h3{font-size:20px}}
